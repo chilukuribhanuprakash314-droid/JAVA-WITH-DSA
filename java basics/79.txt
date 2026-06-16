@@ -1,0 +1,293 @@
+1. What is Java?
+Java is:
+•	Object-Oriented → programs are built using objects and classes. 
+•	Platform Independent → "Write Once, Run Anywhere" (WORA). 
+•	Secure and Robust → commonly used in banking, enterprise systems, and Android development. 
+How Java Runs
+1.	Write Java code (.java file). 
+2.	Compile it using the Java compiler. 
+3.	Compiler generates bytecode (.class file). 
+4.	The Java Virtual Machine (JVM) executes the bytecode. 
+Java Code → Compiler → Bytecode → JVM → Output
+________________________________________
+2. First Java Program
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+Explanation
+public class HelloWorld
+•	Defines a class named HelloWorld. 
+public static void main(String[] args)
+•	Main method. 
+•	Program execution starts here. 
+System.out.println("Hello, World!");
+•	Prints text on the screen. 
+Output:
+Hello, World!
+________________________________________
+3. Variables
+Variables store data.
+Syntax
+datatype variableName = value;
+Example:
+int age = 25;
+double salary = 50000.50;
+char grade = 'A';
+String name = "Rahul";
+boolean isStudent = true;
+________________________________________
+4. Data Types
+Primitive Data Types
+Type	Example	Description
+int	10	Integer
+double	12.5	Decimal number
+char	'A'	Single character
+boolean	true	True/False
+byte	100	Small integer
+short	1000	Short integer
+long	100000L	Large integer
+float	5.5f	Decimal
+Example:
+int marks = 90;
+double pi = 3.14;
+char letter = 'J';
+boolean pass = true;
+________________________________________
+5. Operators
+Arithmetic Operators
+int a = 10;
+int b = 5;
+
+System.out.println(a + b); // 15
+System.out.println(a - b); // 5
+System.out.println(a * b); // 50
+System.out.println(a / b); // 2
+System.out.println(a % b); // 0
+Comparison Operators
+a == b
+a != b
+a > b
+a < b
+a >= b
+a <= b
+Logical Operators
+&&   // AND
+||   // OR
+!    // NOT
+________________________________________
+6. Input from User
+import java.util.Scanner;
+
+public class InputExample {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter your name: ");
+        String name = sc.nextLine();
+
+        System.out.println("Hello " + name);
+    }
+}
+________________________________________
+7. Conditional Statements
+if Statement
+int age = 20;
+
+if(age >= 18){
+    System.out.println("Adult");
+}
+if-else
+if(age >= 18){
+    System.out.println("Adult");
+}
+else{
+    System.out.println("Minor");
+}
+if-else-if
+int marks = 85;
+
+if(marks >= 90){
+    System.out.println("A");
+}
+else if(marks >= 80){
+    System.out.println("B");
+}
+else{
+    System.out.println("C");
+}
+________________________________________
+8. Switch Statement
+int day = 2;
+
+switch(day){
+    case 1:
+        System.out.println("Monday");
+        break;
+
+    case 2:
+        System.out.println("Tuesday");
+        break;
+
+    default:
+        System.out.println("Invalid Day");
+}
+________________________________________
+9. Loops
+for Loop
+for(int i = 1; i <= 5; i++){
+    System.out.println(i);
+}
+Output:
+1
+2
+3
+4
+5
+while Loop
+int i = 1;
+
+while(i <= 5){
+    System.out.println(i);
+    i++;
+}
+do-while Loop
+int i = 1;
+
+do{
+    System.out.println(i);
+    i++;
+}while(i <= 5);
+________________________________________
+10. Arrays
+Arrays store multiple values of the same type.
+int[] numbers = {10, 20, 30, 40};
+Access elements:
+System.out.println(numbers[0]);
+Output:
+10
+Loop through array:
+for(int i = 0; i < numbers.length; i++){
+    System.out.println(numbers[i]);
+}
+________________________________________
+11. Methods
+Methods are reusable blocks of code.
+public static void greet() {
+    System.out.println("Welcome");
+}
+Calling method:
+greet();
+Method with Parameters
+public static int add(int a, int b){
+    return a + b;
+}
+Usage:
+int result = add(5, 3);
+System.out.println(result);
+Output:
+8
+________________________________________
+12. Object-Oriented Programming (OOP)
+Java is based on OOP.
+Class
+Blueprint for creating objects.
+class Student {
+    String name;
+    int age;
+}
+Object
+Student s1 = new Student();
+
+s1.name = "Rahul";
+s1.age = 20;
+Constructor
+class Student {
+    String name;
+
+    Student(String n){
+        name = n;
+    }
+}
+Usage:
+Student s = new Student("Rahul");
+________________________________________
+13. Four Main OOP Concepts
+1. Encapsulation
+Wrap data and methods together.
+class Person {
+    private String name;
+
+    public void setName(String n){
+        name = n;
+    }
+
+    public String getName(){
+        return name;
+    }
+}
+2. Inheritance
+Reuse properties from another class.
+class Animal {
+    void sound(){
+        System.out.println("Animal Sound");
+    }
+}
+
+class Dog extends Animal {
+}
+3. Polymorphism
+Same method behaves differently.
+class Animal {
+    void sound(){
+        System.out.println("Animal");
+    }
+}
+
+class Dog extends Animal {
+    void sound(){
+        System.out.println("Bark");
+    }
+}
+4. Abstraction
+Hide implementation details.
+abstract class Vehicle {
+    abstract void start();
+}
+________________________________________
+14. Exception Handling
+Handles runtime errors gracefully.
+try{
+    int x = 10 / 0;
+}
+catch(Exception e){
+    System.out.println("Error occurred");
+}
+________________________________________
+15. Collections
+Useful data structures.
+ArrayList
+import java.util.ArrayList;
+
+ArrayList<String> names = new ArrayList<>();
+
+names.add("Rahul");
+names.add("Priya");
+
+System.out.println(names);
+________________________________________
+16. Important Java Keywords
+Keyword	Purpose
+class	Create class
+public	Accessible everywhere
+private	Accessible within class
+static	Belongs to class
+final	Constant value
+this	Current object
+super	Parent class
+extends	Inheritance
+implements	Interface implementation
+return	Return value
+
+
